@@ -22,6 +22,7 @@ import { SEO } from "../components/SEO";
 import { useTheme } from "../lib/ThemeContext";
 import { DISCORD_URL, PLAY_STORE_URL } from "../seo/site";
 import { WindowFrame } from "../components/PcShowcase";
+import DesktopChangelog from "../components/DesktopChangelog";
 import {
   desktopServerTypes,
   desktopDownloads,
@@ -318,6 +319,8 @@ export default function DesktopPage() {
             ))}
           </div>
         </section>
+
+        <DesktopChangelog isDark={isDark} card={card} muted={muted} />
 
         {/* Install notes */}
         <section className="max-w-5xl mx-auto relative z-10 mt-20">
