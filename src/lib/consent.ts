@@ -1,9 +1,8 @@
 // Cookie and third-party consent for pockethost.online.
 //
-// The site sets no advertising or analytics cookies. What needs consent is content that
-// makes the visitor's browser contact Google: the Google Fonts stylesheet and Google's
-// "Preferred Sources" script (news.google.com). Neither is in index.html any more; they
-// are added here, and only after the visitor allows "Google fonts and services".
+// The site sets no advertising or analytics cookies, and fonts are self-hosted so they
+// never contact Google. What needs consent is Google's "Preferred Sources" script
+// (news.google.com), which is added here only after the visitor allows it.
 //
 // Strictly necessary storage needs no consent and is not listed as a choice: the theme
 // (light/dark) in localStorage, this consent record, and the Firebase sign-in that the
@@ -16,7 +15,7 @@ export const CONSENT_STORAGE_KEY = "ph-consent";
 export const CONSENT_VERSION = 1;
 
 export interface ConsentChoices {
-  /** Google Fonts and Google's Preferred Sources script. */
+  /** Google's Preferred Sources script (news.google.com). */
   google: boolean;
 }
 
@@ -77,8 +76,6 @@ export function onConsentSettingsOpen(listener: () => void): () => void {
   return () => window.removeEventListener(OPEN_EVENT, listener);
 }
 
-const GOOGLE_FONTS_HREF =
-  "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&family=Press+Start+2P&family=Space+Grotesk:wght@500;600;700&display=swap";
 const PREFERRED_SOURCE_SRC = "https://news.google.com/swg/js/v1/publisher.js";
 
 function addOnce(id: string, create: () => HTMLElement) {
@@ -94,12 +91,6 @@ function addOnce(id: string, create: () => HTMLElement) {
  */
 export function applyConsent(record: ConsentRecord | null = readConsent()): void {
   if (typeof document === "undefined" || !record?.google) return;
-  addOnce("ph-google-fonts", () => {
-    const link = document.createElement("link");
-    link.rel = "stylesheet";
-    link.href = GOOGLE_FONTS_HREF;
-    return link;
-  });
   addOnce("ph-preferred-source", () => {
     const script = document.createElement("script");
     script.async = true;

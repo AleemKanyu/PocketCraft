@@ -28,9 +28,9 @@
     <link rel="manifest" href="/site.webmanifest" />
 
     <!--
-      Google Fonts and Google's Preferred Sources script are not loaded here: they make the
-      browser contact Google, so src/lib/consent.ts adds them only after the visitor allows
-      "Google fonts and services" in the cookie banner. Until then the system font is used.
+      Fonts are self-hosted and bundled into the site CSS so visitors get the full typography
+      without contacting Google. Only Google's Preferred Sources script is gated in
+      src/lib/consent.ts until the visitor allows it in the cookie banner.
     -->
 
     <style>

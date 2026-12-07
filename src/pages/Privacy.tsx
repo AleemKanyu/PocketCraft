@@ -79,7 +79,7 @@ const sections = [
     content: [
       "pockethost.online does not use advertising or tracking cookies and does not run analytics.",
       "• **Necessary storage (always on)**: Your light/dark theme choice and your cookie choice are kept in your browser's local storage. If you sign in on the Remote Control page, Google Firebase keeps your sign-in in your browser so you stay signed in. These are needed for the features you ask for, so they do not need consent.",
-      "• **Google fonts and services (only with your consent)**: If you allow it in the cookie banner, the site loads fonts from Google Fonts and Google's Preferred Sources button script from news.google.com. Your browser then contacts Google, which receives your IP address and browser details. Without your consent the site uses your device's own fonts and the button simply opens Google in a new tab.",
+      "• **Google Preferred Sources (only with your consent)**: If you allow it in the cookie banner, the site loads Google's Preferred Sources button script from news.google.com, which receives your IP address and browser details. Without your consent the button simply opens Google in a new tab. Site fonts are served directly from pockethost.online with no third-party request.",
       "• **Minecraft item pictures**: The site shows small Minecraft item pictures loaded from the jsDelivr content network, which receives your IP address to deliver them.",
       "• **Changing your choice**: Use **Cookie settings** at the bottom of any page. Your choice is stored for 12 months or until you clear your browser's storage.",
     ],

@@ -1,6 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
+import '@fontsource-variable/space-grotesk';
+import '@fontsource/press-start-2p';
 import App from './App.tsx';
 import './index.css';
 

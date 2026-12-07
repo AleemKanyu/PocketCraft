@@ -3,9 +3,10 @@
 
 /* === Theme Variables and Keyframes (moved from @theme) === */
 :root {
-  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-minecraft: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  /* Self-hosted via @fontsource-variable/space-grotesk so fonts render without Google consent. */
+  --font-sans: "Space Grotesk Variable", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-minecraft: "Space Grotesk Variable", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Grotesk Variable", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 
   --color-duo-green: #7FE620;
   --color-duo-green-dark: #6FD614;

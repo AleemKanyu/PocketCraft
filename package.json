@@ -16,6 +16,8 @@
     "release:hostinger": "npm run zip:hostinger"
   },
   "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/press-start-2p": "^5.3.1",
     "@radix-ui/react-slot": "^1.2.4",
     "@tailwindcss/vite": "^4.1.14",
     "@vitejs/plugin-react": "^5.0.4",

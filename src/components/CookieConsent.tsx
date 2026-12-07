@@ -112,8 +112,8 @@ export default function CookieConsent() {
                   Cookies? Just the basics.
                 </h2>
                 <p className={`mt-1 text-[13px] leading-relaxed ${muted}`}>
-                  We don't use ad or tracking cookies. With your OK we load fonts and a Google
-                  sources button from Google, which sees your IP address.{" "}
+                  We don't use ad or tracking cookies. With your OK we load the Google Preferred
+                  Sources button from Google, which sees your IP address.{" "}
                   <Link to="/privacy#cookies" className="font-bold underline underline-offset-2 text-[#58A700]">
                     Details
                   </Link>
@@ -141,8 +141,8 @@ export default function CookieConsent() {
                     />
                     <ChoiceRow
                       isDark={isDark}
-                      title="Google fonts and services"
-                      detail="Fonts from Google Fonts and the Google Preferred Sources button (news.google.com)."
+                      title="Google Preferred Sources"
+                      detail="Loads Google's Preferred Sources button script (news.google.com)."
                       checked={google}
                       onChange={setGoogle}
                     />
